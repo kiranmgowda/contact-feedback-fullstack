@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- Dark mode toggle -->
+  <div class="theme-toggle">
+    <i id="toggleTheme" class="fas fa-moon"></i>
+  </div>
+
+  <!-- Contact Form -->
+  <form id="contactForm">
+    <h2>Contact Us</h2>
+
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input type="text" id="name" required />
+      <label>Name *</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <input type="email" id="email" required />
+      <label>Email *</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-comment"></i>
+      <textarea id="message" maxlength="200" required></textarea>
+      <label>Message *</label>
+      <small id="charCount">200 characters remaining</small>
+    </div>
+
+    <button type="submit" id="submitBtn">
+      <span id="btnText">Send Message</span>
+      <span id="spinner" class="spinner"></span>
+    </button>
+
+    <div id="alertBox"></div>
+  </form>
+
+  <!-- Feedback Button -->
+  <div class="feedback-btn-container">
+    <a href="feedback.html" class="feedback-btn">⭐ Give Feedback</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

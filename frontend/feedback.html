@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+  <form id="feedbackForm" class="feedback-form">
+    <h2>We Value Your Feedback</h2>
+
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input type="text" id="fbName" />
+      <label>Name (optional)</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-star"></i>
+      <select id="rating" required>
+        <option value="">Select Rating *</option>
+        <option value="1">⭐ 1</option>
+        <option value="2">⭐ 2</option>
+        <option value="3">⭐ 3</option>
+        <option value="4">⭐ 4</option>
+        <option value="5">⭐ 5</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-comment"></i>
+      <textarea id="feedbackText" required></textarea>
+      <label>Your Feedback *</label>
+    </div>
+
+    <button type="submit">Submit Feedback</button>
+
+    <div id="feedbackAlert"></div>
+
+    <div class="back-link">
+      <a href="index.html">← Back to Contact</a>
+    </div>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
